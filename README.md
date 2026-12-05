@@ -39,7 +39,7 @@ GNU findutils gives you the full toolkit:
 
 ```sh
 # On the SCO box:
-curl -LO https://github.com/tachytelic/Findutils-4.8.0-for-SCO-OpenServer-5/releases/download/v1.0.0/findutils-4.8.0-sco.tar.gz
+/usr/local/bin/curl -LO https://github.com/tachytelic/Findutils-4.8.0-for-SCO-OpenServer-5/releases/download/v1.0.0/findutils-4.8.0-sco.tar.gz
 gtar xzf findutils-4.8.0-sco.tar.gz
 mv install /usr/local/findutils-4.8.0
 export PATH=/usr/local/findutils-4.8.0/bin:$PATH
