@@ -9,6 +9,11 @@
 #
 # Written for the original Bourne shell: backticks, no $(...).
 
+# Root's umask on the build box is 0077, and a non-login shell never reads
+# /etc/profile, where SCO sets it to 022. Anything built and tarred here comes
+# out unreadable to every user but root unless this is set.
+umask 022
+
 VERSION=4.8.0
 CODE=GFIND
 VENDOR=Scoexpert
