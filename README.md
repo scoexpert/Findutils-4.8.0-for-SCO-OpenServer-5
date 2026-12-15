@@ -34,12 +34,12 @@ GNU findutils gives you the full toolkit:
 
 ## Install
 
-> **Fresh SCO box?** Install [curl with TLS](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
+> **Fresh SCO box?** Install [curl with TLS](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5)
 > first.
 
 ```sh
 # On the SCO box:
-/usr/local/bin/curl -LO https://github.com/tachytelic/Findutils-4.8.0-for-SCO-OpenServer-5/releases/download/v1.0.0/findutils-4.8.0-sco.tar.gz
+/usr/local/bin/curl -LO https://github.com/scoexpert/Findutils-4.8.0-for-SCO-OpenServer-5/releases/download/v1.0.0/findutils-4.8.0-sco.tar.gz
 gtar xzf findutils-4.8.0-sco.tar.gz
 mv install /usr/local/findutils-4.8.0
 export PATH=/usr/local/findutils-4.8.0/bin:$PATH
@@ -107,11 +107,11 @@ this repo applied. The patches and build script are released under MIT.
 
 ## See also
 
-- [curl-7.88.1 for SCO](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
+- [curl-7.88.1 for SCO](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5)
   — the natural first install on a fresh SCO box.
-- [GNU coreutils 8.32 for SCO](https://github.com/tachytelic/Coreutils-8.32-for-SCO-OpenServer-5),
-  [GNU grep 3.7 for SCO](https://github.com/tachytelic/Grep-3.7-for-SCO-OpenServer-5),
-  [GNU gawk 5.1.1 for SCO](https://github.com/tachytelic/Gawk-5.1.1-for-SCO-OpenServer-5)
+- [GNU coreutils 8.32 for SCO](https://github.com/scoexpert/Coreutils-8.32-for-SCO-OpenServer-5),
+  [GNU grep 3.7 for SCO](https://github.com/scoexpert/Grep-3.7-for-SCO-OpenServer-5),
+  [GNU gawk 5.1.1 for SCO](https://github.com/scoexpert/Gawk-5.1.1-for-SCO-OpenServer-5)
   — sibling builds.
 - [More SCO OpenServer 5 binaries](https://scoexpert.com/guides/sco-openserver-5-binaries/)
   — the hub.
