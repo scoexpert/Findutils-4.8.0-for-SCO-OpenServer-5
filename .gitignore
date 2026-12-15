@@ -5,3 +5,6 @@ prebuilt/*.tar.gz
 *.swp
 *~
 .DS_Store
+
+# The built VOLs images ship via GitHub Releases, not via clone bloat
+vols/VOL.000.*
